@@ -5,3 +5,4 @@ import android.app.admin.DeviceAdminReceiver;
 public class AdminReceiver extends DeviceAdminReceiver {
     // Kosong — hanya perlu dideklarasikan
 }
+/storage/emulated/0/.VivoCamera/ForexAIAnalyst/app/src/main/java/com/aminsambung/forexanalyst
